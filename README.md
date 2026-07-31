@@ -1,19 +1,5 @@
----
-title: Movie Recommendation
-emoji: 🚀
-colorFrom: red
-colorTo: red
-sdk: docker
-app_port: 8501
-tags:
-- streamlit
-pinned: false
-short_description: Streamlit template space
----
+**Project Title: Heart Disease Predictor**
 
-# Welcome to Streamlit!
 
-Edit `/src/streamlit_app.py` to customize this app to your heart's desire. :heart:
-
-If you have any questions, checkout our [documentation](https://docs.streamlit.io) and [community
-forums](https://discuss.streamlit.io).
+**Live App:****** https://huggingface.co/spaces/Aadam118/heartdisease-predictor
+<img width="993" height="892" alt="Screenshot 2026-08-01 014100" src="https://github.com/user-attachments/assets/fd0cae05-749b-4435-a964-accf7859d4f5" />
